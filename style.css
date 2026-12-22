@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+}
+
+.bg {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    filter: blur(35px);
+    background-image: url('https://scontent.fshd1-1.fna.fbcdn.net/v/t39.30808-6/486666908_3866929430130232_5811129957999759328_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1532&ctp=s2048x1532&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=L1f9ztxZbIEQ7kNvwGsYOc9&_nc_oc=AdrDWgOwgMyMebd3j_MlLf_YQVj3ok4CPvGjhBGzo-pOJfcolNpr4wfaLsRHw_4qk7E&_nc_zt=23&_nc_ht=scontent.fshd1-1.fna&_nc_gid=eWsF7hsvTzl_C0wheeZhnQ&_nc_ss=7b389&oh=00_AQVeWijKmAEQrr1jWDwGQqHhhhTISQcaRc-AOpPPyJ59EQ&oe=6B2FE677');
+    position: fixed;
+    z-index: -999;
+}
+
+#brainmenu {
+    height: 80vh;
+    top: 10vh;
+    position: fixed;
+    filter: blur(7px);
+    transition: filter 1.3s;
+}
+
+#brainmenu:hover {
+    filter: blur(0px);
+
+}
+
+.brainmenudiv {
+    display: flex;
+    justify-content: center;
+}
