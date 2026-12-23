@@ -21,17 +21,22 @@ body {
 #brainmenu {
     height: 80vh;
     top: 10vh;
+    width: 80vh;
     position: fixed;
+    pointer-events: none;
     filter: blur(7px);
     transition: filter 1.3s;
-}
-
-#brainmenu:hover {
-    filter: blur(0px);
-
 }
 
 .brainmenudiv {
     display: flex;
     justify-content: center;
+}
+
+#brainmenu:has(use:hover) {
+    filter: blur(0px);
+}
+
+#brainmenu use {
+    pointer-events: visiblePainted;
 }
